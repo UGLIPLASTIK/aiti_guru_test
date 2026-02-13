@@ -1,0 +1,23 @@
+@import 'tailwindcss';
+
+@plugin './hero.ts';
+@source '../node_modules/@heroui/theme/dist/**/*.{js,ts,jsx,tsx}';
+@custom-variant dark (&:is(.dark *));
+
+@theme {
+  --color-bgcolor: #f6f6f6;
+  --color-textgray: #b2b3b9;
+  --color-textdarkgrey: rgba(108, 108, 108, 1);
+  --color-textthin: #999999;
+  --color-border: #ececeb;
+  --color-input: #f3f3f3;
+  --color-textmain: rgba(0, 0, 0, 1);
+  --color-btncolor: rgba(36, 46, 219, 1);
+  --color-pagination: rgba(121, 127, 234, 1);
+  --color-checkbox-color: rgba(60, 83, 142, 1);
+  --color-lowraiting: rgba(241, 16, 16, 1);
+}
+
+@utility click-anim {
+  @apply transform transition-transform duration-150 active:scale-95;
+}
